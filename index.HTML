@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtSpace Cairo</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- استيراد خطوط Google - خط Playfair Display للعناوين و Roboto للنصوص الأخرى -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- يمكنك إضافة رابط لأيقونات Font Awesome هنا لأيقونات الـ footer، ولكن سأستخدم نصاً مؤقتاً -->
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <div class="container nav-container">
+            <div class="logo">Art Space</div>
+            <nav>
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#">Workshops</a></li>
+                    <li><a href="#">Categories</a></li>
+                    <li><a href="#">Artists</a></li>
+                    <li><a href="#">Gallery</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="btn btn-book">Book Now</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <h1>Create<br> Something<br> <span class="highlight">Beautiful</span><br> Today</h1>
+                <p>Join Cairo's Most Vibrant Community Of<br> Makers, Painters, And Dreamers.</p>
+                <a href="#" class="btn btn-primary">Explore Workshops</a>
+            </div>
+            <div class="hero-images">
+                <img src="images/Frame 5.png" alt="Flower Bouquet Painting" class="image-large">
+                <img src="images/Frame 6.png" alt="Van Gogh Portrait" class="image-overlay">
+                <div class="sparkle-top">✦</div>
+                <div class="sparkle-bottom">✦</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2>Pick Your Poison</h2>
+            <div class="category-grid">
+                <div class="category-item">
+                    <div class="image-wrapper"><img src="images/Pottery.png" alt="Pottery"></div>
+                    <p>Pottery</p>
+                </div>
+                <div class="category-item">
+                    <div class="image-wrapper"><img src="images/Painting.png" alt="Painting"></div>
+                    <p>Painting</p>
+                </div>
+                <div class="category-item">
+                    <div class="image-wrapper"><img src="images/Macramé.png" alt="Macrame"></div>
+                    <p>Macramé</p>
+                </div>
+                <div class="category-item">
+                    <div class="image-wrapper"><img src="images/Photography.png" alt="Photography"></div>
+                    <p>Photography</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Happening Soon Section -->
+    <section class="happening-soon">
+        <div class="wavy-bg"></div>
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <h2>Happening Soon</h2>
+                    <p>Fresh spots just opened up!</p>
+                </div>
+                <a href="#" class="view-all">View All →</a>
+            </div>
+            <div class="workshop-grid">
+                <!-- Workshop Card 1 -->
+                <div class="workshop-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/Workshop.png" alt="Evening Oil Studies">
+                        <span class="tag tag-limited">Limited</span>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="meta-date">📅 Oct 12, 6:00 PM</span>
+                        </div>
+                        <h3>Evening Oil Studies</h3>
+                        <p class="artist-name">by Omar El-Tahan</p>
+                        <div class="card-footer">
+                            <span class="price">650 EGP</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Workshop Card 2 -->
+                <div class="workshop-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/Workshop1.png" alt="Modern Ceramics">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="meta-date">📅 Oct 12, 6:00 PM</span>
+                        </div>
+                        <h3>Modern Ceramics</h3>
+                        <p class="artist-name">by Sara Mamdoh</p>
+                        <div class="card-footer">
+                            <span class="price">650 EGP</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Workshop Card 3 -->
+                <div class="workshop-card">
+                    <div class="card-image-wrapper">
+                        <img src="images/Workshop2.png" alt="Color Theory 101">
+                    </div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="meta-date">📅 Oct 12, 6:00 PM</span>
+                        </div>
+                        <h3>Color Theory 101</h3>
+                        <p class="artist-name">by Tasnim Ali</p>
+                        <div class="card-footer">
+                            <span class="price">650 EGP</span>
+                            <button class="add-to-cart">+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Artist of the Month Section -->
+    <section class="artist-month">
+        <div class="container artist-container">
+            <div class="artist-image">
+                <img src="images/Frame 39.png" alt="Salma Mamdoh">
+                <span class="image-text-overlay">1 2024</span>
+            </div>
+            <div class="artist-content">
+                <span class="tag tag-artist">Artist of the Month</span>
+                <h2>Salma Mamdoh</h2>
+                <p>Salma is a contemporary muralist based in Aswan. Her work explores the intersection of ancient Egyptian geometry and modern street art. This month, she's leading an exclusive "Ink & Soul" workshop series.</p>
+                <a href="#" class="btn btn-primary">Read Her Story</a>
+                <img src="images/Icon.png" alt="Palette Icon" class="palette-icon">
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="atelier-gallery">
+        <div class="container">
+            <div class="gallery-header">
+                <h2>The Atelier Gallery</h2>
+                <p>Sneak peek of what our students created last week</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="images/gallery-1.png" alt="Gallery Image 1"></div>
+                <div class="gallery-item"><img src="images/gallery-2.png" alt="Gallery Image 2"></div>
+                <div class="gallery-item"><img src="images/gallery-3.png" alt="Gallery Image 3"></div>
+                <div class="gallery-item"><img src="images/gallery-4.png" alt="Gallery Image 4"></div>
+                <div class="gallery-item"><img src="images/gallery-5.png" alt="Gallery Image 5"></div>
+                <div class="gallery-item"><img src="images/gallery-6.png" alt="Gallery Image 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-left">
+                <div class="logo">Art Space</div>
+                <p>A curated digital atelier for Cairo's creative souls. We believe everyone has a masterpiece waiting to be born.</p>
+                <div class="social-icons">
+                    <a href="#" class="icon-placeholder">🌐</a>
+                    <a href="#" class="icon-placeholder">📸</a>
+                    <a href="#" class="icon-placeholder">✉️</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#">MissionCertainly. Based on the provided design image, I have created the separate HTML and CSS code to reproduce the layout as closely as possible.
+
+    
+</body>
